@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090909;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+    padding: 65px 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.tag {
+    color: #ff4d79;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+h1 span {
+    color: #ff477e;
+    text-shadow: 0 0 20px #ff174f;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.envelope {
+    font-size: 90px;
+    margin: 25px;
+    animation: float 2s infinite ease-in-out;
+}
+
+button {
+    background: linear-gradient(45deg, #ff174f, #a60040);
+    border: none;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 20px #ff174f55;
+    margin: 15px;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 30px #ff174f;
+}
+
+.message, .final {
+    background: #171217;
+    border: 1px solid #ff477e66;
+    border-radius: 20px;
+    padding: 30px 20px;
+    margin-top: 35px;
+    box-shadow: 0 0 30px #ff174f22;
+    animation: appear 1s ease;
+}
+
+.message h2, .final h2 {
+    color: #ff477e;
+    margin-bottom: 25px;
+}
+
+.message p, .final p {
+    color: #ddd;
+    line-height: 1.9;
+    margin: 15px 0;
+}
+
+.special {
+    color: #ff8cab !important;
+    font-weight: bold;
+}
+
+.big-heart {
+    font-size: 70px;
+    animation: heartbeat 1s infinite;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    color: #777;
+    font-size: 12px;
+    margin-top: 65px;
+    line-height: 2;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff477e;
+    animation: rise 6s linear forwards;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        padding-top: 50px;
+    }
+
+    .message, .final {
+        padding: 25px 15px;
+    }
+}
